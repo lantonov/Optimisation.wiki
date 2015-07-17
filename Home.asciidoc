@@ -1,0 +1,3 @@
+Welcome to the Rockstar wiki!
+
+Here I intend to share my thoughts during Rockstar tests on chess tuning.
